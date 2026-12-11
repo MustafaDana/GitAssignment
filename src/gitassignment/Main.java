@@ -18,7 +18,7 @@ public class Main {
     
         System.out.println("Welcome to my git assignment");
         System.out.println("This is a updated version");
-    
+        System.out.println("succesfully learnt git");
     
     }
     
